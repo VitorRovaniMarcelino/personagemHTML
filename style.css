@@ -45,3 +45,20 @@ h2 {
   color: #2c3e50;
   margin-top: 15px;
 }
+
+ul {
+  list-style: none;
+  padding: 10px 0;
+}
+
+ul li {
+  background-color: #ecf0f1;
+  margin: 5px 0;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.caracteristicas {
+  text-align: left;
+  margin-top: 15px;
+}
